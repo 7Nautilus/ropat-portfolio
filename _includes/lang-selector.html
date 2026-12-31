@@ -72,9 +72,9 @@
   {% assign path_no_lang = page.url | remove_first: "/fr" | remove_first: "/en" %}
   {% if path_no_lang == "/index.html" or path_no_lang == "/" %}
     {% if current_lang == 'fr' %}
-      {% assign switch_url = '/en/index.html' %}
+      {% assign switch_url = '/en/' %}
     {% else %}
-      {% assign switch_url = '/index.html' %}
+      {% assign switch_url = '/' %}
     {% endif %}
   {% else %}
     {% comment %} 3. Dernier recours : le slug est le meme dans les deux langues. {% endcomment %}
