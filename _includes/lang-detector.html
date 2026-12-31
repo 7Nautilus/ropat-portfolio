@@ -69,7 +69,7 @@
   }
 
   if (isRootPage && preferredLang !== currentLang) {
-    const target = preferredLang === 'fr' ? '/' : '/en/index.html';
+    const target = preferredLang === 'fr' ? '/' : '/en/';
     setCookie('lang_choice', preferredLang, 30);
     window.location.href = target;
     return;
