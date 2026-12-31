@@ -28,10 +28,14 @@ layout: null
     L'accueil FR, lui, n'a jamais eu le probleme : son `page.path` est
     `index.html` a la racine, il ne contient ni `fr/` ni `en/`, donc la boucle ne
     le voit pas. Le defaut etait asymetrique, ce qui explique qu'il ait tenu.
+
+    `fr/experiences.html` EST EXCLU DEPUIS LE 31/12/2026 : aucun lien du site n'y
+    mene, et le sitemap la presentait pourtant comme une page qui compte. Elle
+    reste en ligne. Retirer cette exclusion le jour ou elle est reliee.
   {%- endcomment -%}
   {% for page in site.pages %}
     {% if page.path contains '.html' %}
-      {% unless page.path contains '_layouts' or page.path contains '_includes' or page.path contains 'projects/' or page.path == 'en/index.html' %}
+      {% unless page.path contains '_layouts' or page.path contains '_includes' or page.path contains 'projects/' or page.path == 'en/index.html' or page.path == 'fr/experiences.html' %}
         {% if page.path contains 'fr/' or page.path contains 'en/' %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
