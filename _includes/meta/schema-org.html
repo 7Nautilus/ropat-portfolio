@@ -64,7 +64,7 @@ GÉNÉRATION DU SCHEMA.ORG JSON-LD
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "LocalBusiness",
       "@id": "{{ business_url }}#professionalService",
       "name": "{{ business_name }}",
       "url": "{{ business_url }}",
@@ -152,7 +152,7 @@ GÉNÉRATION DU SCHEMA.ORG JSON-LD
       {% endif %}
       "genre": "{% if project.category == 'music' %}Album Cover Design{% elsif project.category == 'branding' %}Branding{% elsif project.category == 'animation' %}Motion Design{% else %}Graphic Design{% endif %}",
       "isPartOf": {
-        "@id": "{{ business_url }}#professionalService"
+        "@id": "{{ business_url }}#website"
       }
     },
     {
@@ -162,7 +162,7 @@ GÉNÉRATION DU SCHEMA.ORG JSON-LD
       "url": "{{ page.url | absolute_url }}",
       "inLanguage": "{{ page_language }}",
       "isPartOf": {
-        "@id": "{{ business_url }}#professionalService"
+        "@id": "{{ business_url }}#website"
       },
       "datePublished": "{{ date_published }}",
       "dateModified": "{{ date_modified }}",
@@ -182,7 +182,7 @@ GÉNÉRATION DU SCHEMA.ORG JSON-LD
       "url": "{{ page.url | absolute_url }}",
       "inLanguage": "{{ page_language }}",
       "isPartOf": {
-        "@id": "{{ business_url }}#professionalService"
+        "@id": "{{ business_url }}#website"
       },
       "datePublished": "{{ date_published }}",
       "dateModified": "{{ date_modified }}",
@@ -213,7 +213,7 @@ GÉNÉRATION DU SCHEMA.ORG JSON-LD
       "url": "{{ page.url | absolute_url }}",
       "inLanguage": "{{ page_language }}",
       "isPartOf": {
-        "@id": "{{ business_url }}#professionalService"
+        "@id": "{{ business_url }}#website"
       },
       "datePublished": "{{ date_published }}",
       "dateModified": "{{ date_modified }}",
